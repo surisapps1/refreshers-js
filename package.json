@@ -1,6 +1,6 @@
 {
   "name": "refreshers-js",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Write plain `let` variables in React components; they re-render when reassigned. Includes <AsyncView> for loading, error and success states.",
   "main": "index.js",
   "types": "index.d.ts",
