@@ -1,21 +1,53 @@
 {
   "name": "refreshers-js",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Write plain `let` variables in React components; they re-render when reassigned. Includes <AsyncView> for loading, error and success states.",
   "main": "index.js",
   "types": "index.d.ts",
   "exports": {
-    ".": { "types": "./index.d.ts", "default": "./index.js" },
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
     "./babel": "./babel.js",
     "./package.json": "./package.json"
   },
-  "files": ["index.js", "index.d.ts", "babel.js", "AsyncView.js", "request.js", "README.md", "LICENSE"],
-  "keywords": ["react", "react-native", "expo", "state", "babel-plugin", "hooks", "async", "refresh"],
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "babel.js",
+    "AsyncView.js",
+    "request.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "react",
+    "react-native",
+    "expo",
+    "state",
+    "babel-plugin",
+    "hooks",
+    "async",
+    "refresh"
+  ],
   "author": "Sudheer Suri",
   "license": "MIT",
-  "repository": { "type": "git", "url": "git+https://github.com/surisapps1/refreshers-js.git" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/surisapps1/refreshers-js.git"
+  },
   "homepage": "https://github.com/surisapps1/refreshers-js#readme",
-  "bugs": { "url": "https://github.com/surisapps1/refreshers-js/issues" },
-  "peerDependencies": { "react": ">=18", "react-native": "*" },
-  "peerDependenciesMeta": { "react-native": { "optional": true } }
+  "bugs": {
+    "url": "https://github.com/surisapps1/refreshers-js/issues"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-native": "*"
+  },
+  "peerDependenciesMeta": {
+    "react-native": {
+      "optional": true
+    }
+  }
 }
