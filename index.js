@@ -1,5 +1,6 @@
 'use strict';
 const React = require('react');
+const { makeReactive, versionOf } = require('./reactive');
 
 // Runtime used by the Babel plugin (babel.js). Components never call this directly.
 // Returns a stable object holding the "refresher" variables; assigning to any
@@ -8,7 +9,9 @@ function useRefreshers(initial) {
   const [, force] = React.useReducer((n) => n + 1, 0);
   const ref = React.useRef(null);
   if (ref.current === null) {
+    const wrap = makeReactive(force); // arrays/objects inside also re-render when changed in place
     ref.current = new Proxy(Object.assign({}, initial), {
+      get: (target, key) => wrap(target[key]),
       set(target, key, value) {
         if (!Object.is(target[key], value)) {
           target[key] = value;
@@ -41,7 +44,7 @@ function executeOnChange(effect, deps) {
 // Cache helpers are disabled along with the cache (see request.js):
 // const { invalidateCache, clearCache } = require('./request');
 
-module.exports = { refreshers, executeOnce, executeOnChange, useRefreshers /*, invalidateCache, clearCache */ };
+module.exports = { refreshers, executeOnce, executeOnChange, useRefreshers, versionOf /*, invalidateCache, clearCache */ };
 
 // Lazy so non-React-Native users of the hooks don't need react-native installed.
 Object.defineProperty(module.exports, 'AsyncView', {

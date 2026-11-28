@@ -1,6 +1,7 @@
 'use strict';
 const React = require('react');
 const { View } = require('react-native');
+const { versionOf } = require('./reactive');
 const { runRequest /*, peekCache, subscribe */ } = require('./request');
 
 // <AsyncView api loading error success style retries retryDelayMs refreshers />
@@ -50,10 +51,12 @@ function AsyncView({
     let delay = 0;
     if (prev) {
       refreshers.forEach((r, i) => {
-        if (!Object.is(r.refresher, prev[i])) delay = Math.max(delay, r.delayMs || 0);
+        if (!Object.is(r.refresher, prev[i].value) || versionOf(r.refresher) !== prev[i].version) {
+          delay = Math.max(delay, r.delayMs || 0);
+        }
       });
     }
-    prevValues.current = refreshers.map((r) => r.refresher);
+    prevValues.current = refreshers.map((r) => ({ value: r.refresher, version: versionOf(r.refresher) }));
 
     const start = () => {
       setState((s) => (s.status === 'loading' ? s : { status: 'loading' }));
@@ -76,7 +79,7 @@ function AsyncView({
       clearTimeout(timer);
       controller.abort();
     };
-  }, refreshers.map((r) => r.refresher)); // keep the array length fixed
+  }, refreshers.flatMap((r) => [r.refresher, versionOf(r.refresher)])); // keep the array length fixed
 
   let body;
   if (state.status === 'loading') body = React.createElement(Loading);

@@ -27,7 +27,8 @@ Also includes `<AsyncView>`: load data and show loading, error and success for y
 
 - Declare state with `let`, then list the variables once: `refreshers([email, busy])`
 - Assign to change them: `busy = true`. The screen re-renders.
-- Arrays and objects: assign a new one (`items = [...items, x]`). Changing in place does nothing.
+- Arrays and plain objects work too: `items.push(x)` or `user.name = 'Asha'` re-renders.
+- `Map`, `Set` and `Date` are different: assign a new one.
 
 ## AsyncView
 

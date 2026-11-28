@@ -18,6 +18,7 @@
     "babel.js",
     "AsyncView.js",
     "request.js",
+    "reactive.js",
     "README.md",
     "LICENSE"
   ],
