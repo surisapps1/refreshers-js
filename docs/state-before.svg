@@ -1,19 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="528" viewBox="0 0 520 528" role="img" aria-label="Login.tsx: useState">
-<rect width="520" height="528" rx="12" fill="#0d1117"/>
-<rect x="0.5" y="0.5" width="519" height="527" rx="12" fill="none" stroke="#30363d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="528" viewBox="0 0 600 528" role="img" aria-label="Login.tsx: useState">
+<rect width="600" height="528" rx="12" fill="#0d1117"/>
+<rect x="0.5" y="0.5" width="599" height="527" rx="12" fill="none" stroke="#30363d"/>
 <circle cx="22" cy="22" r="5.5" fill="#ff5f57"/>
 <circle cx="40" cy="22" r="5.5" fill="#febc2e"/>
 <circle cx="58" cy="22" r="5.5" fill="#28c840"/>
-<text x="260.0" y="27" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">Login.tsx: useState</text>
-<rect x="441.6" y="10" width="64.4" height="24" rx="12" fill="#f85149" fill-opacity="0.18"/>
-<text x="473.8" y="26" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#f85149">BEFORE</text>
-<line x1="0" y1="43.5" x2="520" y2="43.5" stroke="#30363d"/>
+<text x="300.0" y="27" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#8b949e">Login.tsx: useState</text>
+<rect x="521.6" y="10" width="64.4" height="24" rx="12" fill="#f85149" fill-opacity="0.18"/>
+<text x="553.8" y="26" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#f85149">BEFORE</text>
+<line x1="0" y1="43.5" x2="600" y2="43.5" stroke="#30363d"/>
 <text x="22.0" y="68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ff7b72" xml:space="preserve" textLength="50.4" lengthAdjust="spacing">export</text>
 <text x="80.8" y="68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ff7b72" xml:space="preserve" textLength="58.8" lengthAdjust="spacing">default</text>
 <text x="148.0" y="68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ff7b72" xml:space="preserve" textLength="67.2" lengthAdjust="spacing">function</text>
 <text x="223.6" y="68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#d2a8ff" xml:space="preserve" textLength="42.0" lengthAdjust="spacing">Login</text>
 <text x="265.6" y="68" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#e6edf3" xml:space="preserve" textLength="33.6" lengthAdjust="spacing">() {</text>
-<rect x="0" y="74" width="520" height="22" fill="#f85149" fill-opacity="0.14"/>
+<rect x="0" y="74" width="600" height="22" fill="#f85149" fill-opacity="0.14"/>
 <rect x="0" y="74" width="3" height="22" fill="#f85149"/>
 <text x="38.8" y="90" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ff7b72" xml:space="preserve" textLength="42.0" lengthAdjust="spacing">const</text>
 <text x="80.8" y="90" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#e6edf3" xml:space="preserve" textLength="176.4" lengthAdjust="spacing"> [email, setEmail] = </text>
@@ -21,13 +21,13 @@
 <text x="324.4" y="90" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#e6edf3" xml:space="preserve">(</text>
 <text x="332.8" y="90" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#a5d6ff" xml:space="preserve" textLength="16.8" lengthAdjust="spacing">&#x27;&#x27;</text>
 <text x="349.6" y="90" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#e6edf3" xml:space="preserve" textLength="16.8" lengthAdjust="spacing">);</text>
-<rect x="0" y="96" width="520" height="22" fill="#f85149" fill-opacity="0.14"/>
+<rect x="0" y="96" width="600" height="22" fill="#f85149" fill-opacity="0.14"/>
 <rect x="0" y="96" width="3" height="22" fill="#f85149"/>
 <text x="38.8" y="112" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ff7b72" xml:space="preserve" textLength="42.0" lengthAdjust="spacing">const</text>
 <text x="80.8" y="112" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#e6edf3" xml:space="preserve" textLength="159.6" lengthAdjust="spacing"> [busy, setBusy] = </text>
 <text x="240.4" y="112" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#d2a8ff" xml:space="preserve" textLength="67.2" lengthAdjust="spacing">useState</text>
 <text x="307.6" y="112" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#e6edf3" xml:space="preserve" textLength="67.2" lengthAdjust="spacing">(false);</text>
-<rect x="0" y="118" width="520" height="22" fill="#f85149" fill-opacity="0.14"/>
+<rect x="0" y="118" width="600" height="22" fill="#f85149" fill-opacity="0.14"/>
 <rect x="0" y="118" width="3" height="22" fill="#f85149"/>
 <text x="38.8" y="134" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ff7b72" xml:space="preserve" textLength="42.0" lengthAdjust="spacing">const</text>
 <text x="80.8" y="134" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#e6edf3" xml:space="preserve" textLength="176.4" lengthAdjust="spacing"> [error, setError] = </text>
@@ -39,13 +39,13 @@
 <text x="80.8" y="178" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#e6edf3" xml:space="preserve" textLength="75.6" lengthAdjust="spacing"> login = </text>
 <text x="156.4" y="178" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ff7b72" xml:space="preserve" textLength="42.0" lengthAdjust="spacing">async</text>
 <text x="198.4" y="178" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#e6edf3" xml:space="preserve" textLength="67.2" lengthAdjust="spacing"> () =&gt; {</text>
-<rect x="0" y="184" width="520" height="22" fill="#f85149" fill-opacity="0.14"/>
+<rect x="0" y="184" width="600" height="22" fill="#f85149" fill-opacity="0.14"/>
 <rect x="0" y="184" width="3" height="22" fill="#f85149"/>
 <text x="55.6" y="200" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#d2a8ff" xml:space="preserve" textLength="67.2" lengthAdjust="spacing">setError</text>
 <text x="122.8" y="200" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#e6edf3" xml:space="preserve">(</text>
 <text x="131.2" y="200" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#a5d6ff" xml:space="preserve" textLength="16.8" lengthAdjust="spacing">&#x27;&#x27;</text>
 <text x="148.0" y="200" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#e6edf3" xml:space="preserve" textLength="16.8" lengthAdjust="spacing">);</text>
-<rect x="0" y="206" width="520" height="22" fill="#f85149" fill-opacity="0.14"/>
+<rect x="0" y="206" width="600" height="22" fill="#f85149" fill-opacity="0.14"/>
 <rect x="0" y="206" width="3" height="22" fill="#f85149"/>
 <text x="55.6" y="222" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#d2a8ff" xml:space="preserve" textLength="58.8" lengthAdjust="spacing">setBusy</text>
 <text x="114.4" y="222" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#e6edf3" xml:space="preserve" textLength="58.8" lengthAdjust="spacing">(true);</text>
@@ -57,11 +57,11 @@
 <text x="22.0" y="288" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#e6edf3" xml:space="preserve" textLength="50.4" lengthAdjust="spacing">    } </text>
 <text x="72.4" y="288" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#ff7b72" xml:space="preserve" textLength="42.0" lengthAdjust="spacing">catch</text>
 <text x="114.4" y="288" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#e6edf3" xml:space="preserve" textLength="50.4" lengthAdjust="spacing"> (e) {</text>
-<rect x="0" y="294" width="520" height="22" fill="#f85149" fill-opacity="0.14"/>
+<rect x="0" y="294" width="600" height="22" fill="#f85149" fill-opacity="0.14"/>
 <rect x="0" y="294" width="3" height="22" fill="#f85149"/>
 <text x="72.4" y="310" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#d2a8ff" xml:space="preserve" textLength="67.2" lengthAdjust="spacing">setError</text>
 <text x="139.6" y="310" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#e6edf3" xml:space="preserve" textLength="100.8" lengthAdjust="spacing">(e.message);</text>
-<rect x="0" y="316" width="520" height="22" fill="#f85149" fill-opacity="0.14"/>
+<rect x="0" y="316" width="600" height="22" fill="#f85149" fill-opacity="0.14"/>
 <rect x="0" y="316" width="3" height="22" fill="#f85149"/>
 <text x="72.4" y="332" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#d2a8ff" xml:space="preserve" textLength="58.8" lengthAdjust="spacing">setBusy</text>
 <text x="131.2" y="332" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#e6edf3" xml:space="preserve" textLength="67.2" lengthAdjust="spacing">(false);</text>

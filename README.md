@@ -8,13 +8,21 @@ Also includes `<AsyncView>`: load data and show loading, error and success for y
 
 **State**
 
-![useState version](docs/state-before.svg)
-![refreshers-js version](docs/state-after.svg)
+<table>
+<tr>
+<td width="50%" valign="top"><img src="docs/state-before.svg" alt="useState version"></td>
+<td width="50%" valign="top"><img src="docs/state-after.svg" alt="refreshers-js version"></td>
+</tr>
+</table>
 
 **Loading data**
 
-![useEffect version](docs/async-before.svg)
-![AsyncView version](docs/async-after.svg)
+<table>
+<tr>
+<td width="50%" valign="top"><img src="docs/async-before.svg" alt="useEffect version"></td>
+<td width="50%" valign="top"><img src="docs/async-after.svg" alt="AsyncView version"></td>
+</tr>
+</table>
 
 ## Setup
 
